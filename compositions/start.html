@@ -11,6 +11,9 @@
     #s-pink { left: 120px; bottom: 120px; width: 330px; }
     #s-phones { position: absolute; left: 175px; top: 668px; width: 200px; }
     #s-teacher { left: 440px; bottom: 120px; width: 190px; }
+    /* "Your teacher" name tag, the yellow Divide's first appearance (on the word "teacher") */
+    #s-tag { position: absolute; left: 660px; top: 806px; padding: 6px 22px 8px; background: #fbe9b2; border: 4px solid #00454d; border-radius: 24px; font-size: 44px; font-weight: 800; color: #00454d; white-space: nowrap; transform-origin: 0% 50%; }
+    #s-tag::after { content: ""; position: absolute; left: -14px; top: 50%; width: 20px; height: 20px; margin-top: -10px; background: inherit; border-left: 4px solid #00454d; border-bottom: 4px solid #00454d; transform: rotate(45deg); }
 
     #s-card { position: absolute; left: 330px; top: 430px; width: 360px; padding: 18px 22px; background: #ffffff; border: 5px solid #00454d; border-radius: 18px; transform-origin: 50% 100%; }
     #s-card-k { font-size: 28px; font-weight: 700; color: #666873; }
@@ -48,6 +51,7 @@
       <img id="s-pink" class="s-char" data-layout-allow-overflow src="assets/brand/char-plus.png" alt="pink plus character, the student" />
       <img id="s-phones" src="assets/doodles/headphones.svg" alt="headphones" />
       <img id="s-teacher" class="s-char" data-layout-allow-overflow src="assets/brand/char-divide.png" alt="yellow divide character, the teacher" />
+      <div id="s-tag">Your teacher</div>
       <div id="s-card"><div id="s-card-k">Zoom link</div><div id="s-card-v">zoom.us/j/plus</div></div>
 
       <div id="s-laptop">
@@ -117,6 +121,7 @@
     S("#s-pink", { y: 0, rotation: 0 });
     S("#s-phones", { opacity: 0, y: -420, rotation: -10 });
     S("#s-teacher", { y: 330 });
+    S("#s-tag", { opacity: 0, scale: 0.4, x: -20 });
     S("#s-card", { opacity: 0, scale: 0.4 });
     S("#s-cursor", { opacity: 0, x: 980, y: 980 });
     S("#s-laptop", { opacity: 0, y: 50 });
@@ -142,6 +147,7 @@
     // "join Zoom using the link your teacher gives you" — teacher shows the link, cursor clicks it
     tl.to("#s-teacher", { y: 0, duration: 0.5, ease: "back.out(1.5)" }, 3.45);
     tl.to("#s-card", { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)" }, 4.75);
+    tl.to("#s-tag", { opacity: 1, scale: 1, x: 0, duration: 0.4, ease: "back.out(1.9)" }, 5.0); // "teacher" 5.08
     tl.to("#s-cursor", { opacity: 1, duration: 0.15 }, 4.9);
     tl.to("#s-cursor", { x: 545, y: 505, duration: 0.45, ease: "power3.out" }, 4.9);
     tl.to("#s-cursor", { scale: 0.85, duration: 0.08, ease: "power2.in" }, 5.38);
@@ -162,7 +168,7 @@
     tl.to("#s-ok2", { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 8.5);
 
     // "You'll start in the main Zoom room" — the camera pushes into the Zoom window
-    tl.to(["#s-label", "#s-pink", "#s-phones", "#s-teacher", "#s-card"], { opacity: 0, duration: 0.3 }, 9.5);
+    tl.to(["#s-label", "#s-pink", "#s-phones", "#s-teacher", "#s-card", "#s-tag"], { opacity: 0, duration: 0.3 }, 9.5);
     tl.to([".s-ok", "#s-math"], { opacity: 0, duration: 0.25 }, 9.6);
     tl.to(["#s-laptop > svg"], { opacity: 0, duration: 0.4 }, 9.7);
     tl.to("#s-stage", { scale: 3.0952, x: -150, y: 207.5, duration: 1.1, ease: "power2.inOut" }, 9.7);

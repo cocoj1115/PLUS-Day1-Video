@@ -4,14 +4,14 @@
   "voice_id": "95d52e056b7b495dab8f090b44fa2ec4",
   "voice_name": "Cassidy - Expressive & Imaginative",
   "section_gap_s": 0.5,
-  "total_s": 125.173,
+  "total_s": 123.323,
   "sections": [
     {
       "id": "s1",
       "title": "Welcome",
       "text": "Welcome to PLUS! We're excited to meet you. PLUS helps you learn math with support from an online tutor.",
       "start_s": 0.0,
-      "duration_s": 10.453,
+      "duration_s": 8.603,
       "words": [
         {
           "text": "Welcome",
@@ -55,58 +55,58 @@
         },
         {
           "text": "PLUS",
-          "start": 5.75,
-          "end": 6.006
+          "start": 3.9,
+          "end": 4.156
         },
         {
           "text": "helps",
-          "start": 6.262,
-          "end": 6.39
+          "start": 4.412,
+          "end": 4.54
         },
         {
           "text": "you",
-          "start": 6.518,
-          "end": 6.603
+          "start": 4.668,
+          "end": 4.753
         },
         {
           "text": "learn",
-          "start": 6.646,
-          "end": 6.774
+          "start": 4.796,
+          "end": 4.924
         },
         {
           "text": "math",
-          "start": 6.859,
-          "end": 7.115
+          "start": 5.009,
+          "end": 5.265
         },
         {
           "text": "with",
-          "start": 7.243,
-          "end": 7.371
+          "start": 5.393,
+          "end": 5.521
         },
         {
           "text": "support",
-          "start": 7.414,
-          "end": 7.585
+          "start": 5.564,
+          "end": 5.735
         },
         {
           "text": "from",
-          "start": 7.841,
-          "end": 7.969
+          "start": 5.991,
+          "end": 6.119
         },
         {
           "text": "an",
-          "start": 8.011,
-          "end": 8.054
+          "start": 6.161,
+          "end": 6.204
         },
         {
           "text": "online",
-          "start": 8.097,
-          "end": 8.267
+          "start": 6.247,
+          "end": 6.417
         },
         {
           "text": "tutor",
-          "start": 8.523,
-          "end": 8.779
+          "start": 6.673,
+          "end": 6.929
         }
       ]
     },
@@ -114,7 +114,7 @@
       "id": "s2",
       "title": "Who is your tutor?",
       "text": "So, who is your tutor? Your tutor is a college student, usually from Carnegie Mellon University. They'll get to know you, answer your questions, and help you work through tricky problems. It's okay to make mistakes or say, \"I don't understand yet.\" That's part of learning!",
-      "start_s": 10.453,
+      "start_s": 8.603,
       "duration_s": 19.071,
       "words": [
         {
@@ -353,7 +353,7 @@
       "id": "s3",
       "title": "Getting started: Zoom + math software",
       "text": "Here's how to get started. First, put on your headphones and join Zoom using the link your teacher gives you. Open your math software, too. Keep both open during tutoring. You'll start in the main Zoom room, where the tutors will welcome you.",
-      "start_s": 29.524,
+      "start_s": 27.674,
       "duration_s": 16.17,
       "words": [
         {
@@ -577,7 +577,7 @@
       "id": "s4",
       "title": "Your breakout room",
       "text": "Next, your tutor will move you into your own breakout room\u2014a smaller Zoom room just for you. You might only see yourself at first. That's okay! You're in the right place. Your tutor helps a few students and visits their rooms one at a time. Stay in your room and start your math work. Your tutor will come to you.",
-      "start_s": 45.693,
+      "start_s": 43.843,
       "duration_s": 22.187,
       "words": [
         {
@@ -891,7 +891,7 @@
       "id": "s5",
       "title": "When your tutor joins",
       "text": "When your tutor joins, say hello! Make sure you can hear each other. Then share your screen so they can see your math. Show them what you've tried, and tell them where you need help.",
-      "start_s": 67.881,
+      "start_s": 66.031,
       "duration_s": 12.232,
       "words": [
         {
@@ -1075,7 +1075,7 @@
       "id": "s6",
       "title": "Math goals + fruit snack",
       "text": "Your tutor will also help you set math goals, like how much time you'll spend practicing or how much work you'll finish. Each week, if you reach at least one of your goals, you can earn a fruit snack from your teacher!",
-      "start_s": 80.113,
+      "start_s": 78.263,
       "duration_s": 12.99,
       "words": [
         {
@@ -1294,7 +1294,7 @@
       "id": "s7",
       "title": "When your tutor steps out",
       "text": "Sometimes, your tutor will step out to help another student. Stay in your room and keep working. They'll check back in with you. Need help before they return? Click \"Raise Hand\" in Zoom. While you wait, try another step or another problem if you can. If you can't hear your tutor or can't share your screen, let your teacher know.",
-      "start_s": 93.103,
+      "start_s": 91.253,
       "duration_s": 22.978,
       "words": [
         {
@@ -1603,7 +1603,7 @@
       "id": "s8",
       "title": "Outro",
       "text": "Keep practicing, ask questions, and take it one step at a time. Your tutor is here to help you reach your goals. You've got this!",
-      "start_s": 116.081,
+      "start_s": 114.231,
       "duration_s": 9.092,
       "words": [
         {

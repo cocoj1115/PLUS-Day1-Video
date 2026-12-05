@@ -14,9 +14,7 @@ import json, re, subprocess
 SENTENCE_GAP = 0.35   # extra silence after each sentence (s)
 SCENE_GAP = 0.8       # extra hold at the end of each scene, before the camera moves on (s)
 # extra room after specific sentences: (section id, sentence index from 0) -> seconds
-OVERRIDES = {
-    ("s1", 1): 2.2,   # "We're excited to meet you." -> the cast is introduced with name tags
-}
+OVERRIDES = {}
 LEAD = 0.3            # must match tools/build_index.py
 NAMES = ["welcome", "tutor", "start", "breakout", "joins", "goals", "stepout", "outro"]
 
