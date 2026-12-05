@@ -1,9 +1,11 @@
 # Builds index.html: the persistent hand-drawn landscape, one host per scene, the voiceover
 # and the sound effects. Scene slots come from assets/voice/vo_meta.json, so a voiceover
-# regen only needs:  python3 tools/build_index.py
+# regen only needs:  python3 tools/pace.py && python3 tools/build_index.py
+# It uses the PACED voiceover (tools/pace.py adds breathing room after sentences and scenes).
 import json
 
-meta = json.load(open("assets/voice/vo_meta.json"))
+meta = json.load(open("assets/voice/vo_paced_meta.json"))
+PACING = json.load(open("tools/pacing.json"))
 LEAD = 0.3          # silence before the first word
 END_HOLD = 2.8      # hold on the last frame after the voice ends
 secs = meta["sections"]
@@ -35,9 +37,13 @@ for s in pan_seams:
     SFX.append((None, s - 0.25, "whoosh-short", 0.12))
 DUR = {"pop": 0.72, "chime": 1.6, "sparkle": 1.8, "click": 0.3, "click-soft": 0.3, "whoosh-short": 0.6, "ping": 0.9}
 
+def warp(scene, t):
+    # SFX times are written in the original voiceover time, like the scene cues
+    return t + sum(g for at, g in PACING[names[scene]] if t >= at)
+
 events = []
 for sc, t, f, v in SFX:
-    a = round((starts[sc] if sc is not None else 0) + t, 3)
+    a = round(starts[sc] + warp(sc, t) if sc is not None else t, 3)
     events.append((a, f, v))
 events.sort()
 lanes_end = []  # one lane per overlapping sound, lowest free lane first
@@ -102,8 +108,8 @@ html = f'''<!doctype html>
 
 {chr(10).join(hosts)}
 
-      <!-- Voiceover: HeyGen Cassidy (assets/voice/vo-full.mp3, built by tools/make_vo_heygen.py) -->
-      <audio id="vo" class="clip" src="assets/voice/vo-full.mp3" data-start="{LEAD}" data-track-index="2" data-volume="1"></audio>
+      <!-- Voiceover: HeyGen Cassidy (assets/voice/vo-paced.mp3: vo-full.mp3 from tools/make_vo_heygen.py, paced by tools/pace.py) -->
+      <audio id="vo" class="clip" src="assets/voice/vo-paced.mp3" data-start="{LEAD}" data-track-index="2" data-volume="1"></audio>
 
       <!-- Sound effects on on-screen actions (no music bed, per the brief) -->
 {chr(10).join(audio_tags)}

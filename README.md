@@ -50,9 +50,14 @@ Inside Claude Code the skills run the CLI through `node .claude/skills/hyperfram
 - **Narration text:** edit the VO in `script.md`, then regenerate the voiceover and the scene slots:
   ```bash
   HEYGEN_API_KEY=... python3 tools/make_vo_heygen.py script.md assets/voice 95d52e056b7b495dab8f090b44fa2ec4
+  python3 tools/pace.py
   python3 tools/build_index.py
   ```
   New narration changes word timings, so re-check the cues in the scenes that changed.
+- **Pacing:** `tools/pace.py` writes `assets/voice/vo-paced.mp3` (the film's voiceover) with silences after each
+  sentence and at scene ends, and updates the `PACING` block in every scene. Change `SENTENCE_GAP`, `SCENE_GAP` or
+  `OVERRIDES` there, then run `python3 tools/pace.py && python3 tools/build_index.py`. Scene cues stay written in
+  the original voiceover time; the PACING block shifts them.
 - **Icons:** edit `tools/node/doodles.mjs`, then `cd tools/node && npm install && node doodles.mjs`.
 
 Secrets (Figma token, HeyGen API key) are never committed; they live in the cloud environment settings.

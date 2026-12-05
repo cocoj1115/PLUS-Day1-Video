@@ -1,9 +1,10 @@
 # PLUS Intro Video — Storyboard
 
-The shot list for the film as built (v4). Times are film times; every reveal is cued to the
-narration's word timings in `assets/voice/vo_meta.json`.
+The shot list for the film as built in v4. **v5 adds pacing:** `tools/pace.py` inserts 0.35 s of silence after
+every sentence and a 0.8 s hold at the end of every scene, so v5 runs ~2:08 and every time below shifts later.
+The times in this list (and the cues in the scene files) stay in the original v4 voiceover time.
 
-- **Length:** 1:51 (voiceover 1:48 + 0.3 s lead-in + ~2.8 s closing hold)
+- **Length:** v4 1:51 → v5 2:08 (paced voiceover 2:05 + 0.3 s lead-in + ~2.8 s closing hold)
 - **Format:** 1920×1080, 30 fps, hand-drawn style from the PLUS Teacher Handbook (`design/brand.md`)
 - **Voice:** HeyGen "Cassidy – Expressive & Imaginative"
 - **Audio:** voiceover + small sound effects on on-screen actions. No music bed; a short chime at the logo and at "You've got this!".
@@ -33,6 +34,7 @@ narration's word timings in `assets/voice/vo_meta.json`.
 | 0:00 | — | Cream paper; the hills rise in. |
 | 0:00.6 | "Welcome to PLUS!" | Title word by word; PLUS logo pops in; highlighter under "PLUS!". |
 | 0:01.8 | "We're excited to meet you." | Four mascots pop up over the hill and wave. |
+| (v5 pause, 2.2 s) | — | Name tags pop up one by one, each mascot hops: **You** · **Your tutor** · **Your teacher** · **Classmate**. They clear as the title moves up. |
 | 0:03.5 | "PLUS helps you learn math…" | Title moves up; a laptop is drawn in pencil; "3x + 5 = 20" appears. |
 | 0:06.0 | "…from an online tutor." | The tutor's video tile and a "Hi!" bubble appear inside the screen. |
 
