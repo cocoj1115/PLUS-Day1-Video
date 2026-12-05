@@ -1,9 +1,10 @@
 # PLUS Intro Video — Storyboard
 
-The shot list for the film as built (v4). Times are film times; every reveal is cued to the
-narration's word timings in `assets/voice/vo_meta.json`.
+The shot list for the film as built in v4. **v5 adds pacing:** `tools/pace.py` inserts 0.35 s of silence after
+every sentence and a 0.8 s hold at the end of every scene, so v5 runs ~2:06 and every time below shifts later.
+The times in this list (and the cues in the scene files) stay in the original v4 voiceover time.
 
-- **Length:** 1:51 (voiceover 1:48 + 0.3 s lead-in + ~2.8 s closing hold)
+- **Length:** v4 1:51 → v5 2:06 (paced voiceover 2:03 + 0.3 s lead-in + ~2.8 s closing hold)
 - **Format:** 1920×1080, 30 fps, hand-drawn style from the PLUS Teacher Handbook (`design/brand.md`)
 - **Voice:** HeyGen "Cassidy – Expressive & Imaginative"
 - **Audio:** voiceover + small sound effects on on-screen actions. No music bed; a short chime at the logo and at "You've got this!".
@@ -33,6 +34,7 @@ narration's word timings in `assets/voice/vo_meta.json`.
 | 0:00 | — | Cream paper; the hills rise in. |
 | 0:00.6 | "Welcome to PLUS!" | Title word by word; PLUS logo pops in; highlighter under "PLUS!". |
 | 0:01.8 | "We're excited to meet you." | Four mascots pop up over the hill and wave. |
+| 0:02.6 (v5) | "…meet **you**." | A pink **"You"** tag pops above the pink Plus, who hops; it stays for the rest of the scene. Roles are labelled just in time, when the voice names them: the tutor's tile says "Tutor" at "online tutor", the teacher gets a **"Your teacher"** tag at "your teacher" in scene 3. |
 | 0:03.5 | "PLUS helps you learn math…" | Title moves up; a laptop is drawn in pencil; "3x + 5 = 20" appears. |
 | 0:06.0 | "…from an online tutor." | The tutor's video tile and a "Hi!" bubble appear inside the screen. |
 
@@ -50,7 +52,7 @@ narration's word timings in `assets/voice/vo_meta.json`.
 |---|---|---|
 | 0:24.6 | "Here's how to get started." | Label "Getting started". |
 | 0:26.0 | "First, put on your headphones…" | Headphones drop onto the student. |
-| 0:27.5 | "…join Zoom using the link your teacher gives you." | The teacher shows a link card; a cursor clicks it. |
+| 0:27.5 | "…join Zoom using the link your teacher gives you." | The teacher shows a link card; a cursor clicks it. v5: a "Your teacher" tag pops beside the teacher on "teacher". |
 | 0:30.5 | "Open your math software, too." | A laptop with the Zoom window and the math window side by side. |
 | 0:32.3 | "Keep both open during tutoring." | A check above each window. |
 | 0:34.1 | "You'll start in the main Zoom room, where the tutors will welcome you." | The camera pushes into the Zoom window: the main room grid; tutors wave. Ends on exactly the first frame of scene 4. |

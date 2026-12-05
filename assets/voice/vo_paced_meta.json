@@ -1,0 +1,1742 @@
+{
+  "provider": "heygen",
+  "model": "heygen-voice-1-turbo-free",
+  "voice_id": "95d52e056b7b495dab8f090b44fa2ec4",
+  "voice_name": "Cassidy - Expressive & Imaginative",
+  "section_gap_s": 0.5,
+  "total_s": 123.323,
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Welcome",
+      "text": "Welcome to PLUS! We're excited to meet you. PLUS helps you learn math with support from an online tutor.",
+      "start_s": 0.0,
+      "duration_s": 8.603,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.256,
+          "end": 0.683
+        },
+        {
+          "text": "to",
+          "start": 0.725,
+          "end": 0.811
+        },
+        {
+          "text": "PLUS",
+          "start": 0.853,
+          "end": 1.024
+        },
+        {
+          "text": "We're",
+          "start": 1.801,
+          "end": 2.014
+        },
+        {
+          "text": "excited",
+          "start": 2.057,
+          "end": 2.313
+        },
+        {
+          "text": "to",
+          "start": 2.441,
+          "end": 2.569
+        },
+        {
+          "text": "meet",
+          "start": 2.611,
+          "end": 2.697
+        },
+        {
+          "text": "you",
+          "start": 2.739,
+          "end": 2.867
+        },
+        {
+          "text": "PLUS",
+          "start": 3.9,
+          "end": 4.156
+        },
+        {
+          "text": "helps",
+          "start": 4.412,
+          "end": 4.54
+        },
+        {
+          "text": "you",
+          "start": 4.668,
+          "end": 4.753
+        },
+        {
+          "text": "learn",
+          "start": 4.796,
+          "end": 4.924
+        },
+        {
+          "text": "math",
+          "start": 5.009,
+          "end": 5.265
+        },
+        {
+          "text": "with",
+          "start": 5.393,
+          "end": 5.521
+        },
+        {
+          "text": "support",
+          "start": 5.564,
+          "end": 5.735
+        },
+        {
+          "text": "from",
+          "start": 5.991,
+          "end": 6.119
+        },
+        {
+          "text": "an",
+          "start": 6.161,
+          "end": 6.204
+        },
+        {
+          "text": "online",
+          "start": 6.247,
+          "end": 6.417
+        },
+        {
+          "text": "tutor",
+          "start": 6.673,
+          "end": 6.929
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Who is your tutor?",
+      "text": "So, who is your tutor? Your tutor is a college student, usually from Carnegie Mellon University. They'll get to know you, answer your questions, and help you work through tricky problems. It's okay to make mistakes or say, \"I don't understand yet.\" That's part of learning!",
+      "start_s": 8.603,
+      "duration_s": 19.071,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.299,
+          "end": 0.512
+        },
+        {
+          "text": "who",
+          "start": 0.853,
+          "end": 0.981
+        },
+        {
+          "text": "is",
+          "start": 1.024,
+          "end": 1.109
+        },
+        {
+          "text": "your",
+          "start": 1.152,
+          "end": 1.28
+        },
+        {
+          "text": "tutor",
+          "start": 1.323,
+          "end": 1.536
+        },
+        {
+          "text": "Your",
+          "start": 2.441,
+          "end": 2.569
+        },
+        {
+          "text": "tutor",
+          "start": 2.611,
+          "end": 2.867
+        },
+        {
+          "text": "is",
+          "start": 2.953,
+          "end": 3.038
+        },
+        {
+          "text": "a",
+          "start": 3.081,
+          "end": 3.123
+        },
+        {
+          "text": "college",
+          "start": 3.166,
+          "end": 3.379
+        },
+        {
+          "text": "student",
+          "start": 3.593,
+          "end": 3.763
+        },
+        {
+          "text": "usually",
+          "start": 4.19,
+          "end": 4.361
+        },
+        {
+          "text": "from",
+          "start": 4.617,
+          "end": 4.745
+        },
+        {
+          "text": "Carnegie",
+          "start": 4.787,
+          "end": 5.171
+        },
+        {
+          "text": "Mellon",
+          "start": 5.214,
+          "end": 5.427
+        },
+        {
+          "text": "University",
+          "start": 5.47,
+          "end": 5.854
+        },
+        {
+          "text": "They'll",
+          "start": 6.972,
+          "end": 7.1
+        },
+        {
+          "text": "get",
+          "start": 7.143,
+          "end": 7.228
+        },
+        {
+          "text": "to",
+          "start": 7.271,
+          "end": 7.356
+        },
+        {
+          "text": "know",
+          "start": 7.399,
+          "end": 7.527
+        },
+        {
+          "text": "you",
+          "start": 7.569,
+          "end": 7.74
+        },
+        {
+          "text": "answer",
+          "start": 8.167,
+          "end": 8.295
+        },
+        {
+          "text": "your",
+          "start": 8.465,
+          "end": 8.551
+        },
+        {
+          "text": "questions",
+          "start": 8.593,
+          "end": 8.807
+        },
+        {
+          "text": "and",
+          "start": 9.489,
+          "end": 9.703
+        },
+        {
+          "text": "help",
+          "start": 9.745,
+          "end": 9.916
+        },
+        {
+          "text": "you",
+          "start": 9.959,
+          "end": 10.044
+        },
+        {
+          "text": "work",
+          "start": 10.087,
+          "end": 10.215
+        },
+        {
+          "text": "through",
+          "start": 10.3,
+          "end": 10.471
+        },
+        {
+          "text": "tricky",
+          "start": 10.513,
+          "end": 10.727
+        },
+        {
+          "text": "problems",
+          "start": 10.812,
+          "end": 11.025
+        },
+        {
+          "text": "It's",
+          "start": 12.054,
+          "end": 12.225
+        },
+        {
+          "text": "okay",
+          "start": 12.267,
+          "end": 12.353
+        },
+        {
+          "text": "to",
+          "start": 12.566,
+          "end": 12.651
+        },
+        {
+          "text": "make",
+          "start": 12.694,
+          "end": 12.779
+        },
+        {
+          "text": "mistakes",
+          "start": 12.822,
+          "end": 13.206
+        },
+        {
+          "text": "or",
+          "start": 13.377,
+          "end": 13.462
+        },
+        {
+          "text": "say",
+          "start": 13.505,
+          "end": 13.718
+        },
+        {
+          "text": "I",
+          "start": 14.059,
+          "end": 14.486
+        },
+        {
+          "text": "don't",
+          "start": 14.529,
+          "end": 14.699
+        },
+        {
+          "text": "understand",
+          "start": 14.742,
+          "end": 15.126
+        },
+        {
+          "text": "yet",
+          "start": 15.211,
+          "end": 15.339
+        },
+        {
+          "text": "That's",
+          "start": 16.329,
+          "end": 16.543
+        },
+        {
+          "text": "part",
+          "start": 16.585,
+          "end": 16.756
+        },
+        {
+          "text": "of",
+          "start": 16.799,
+          "end": 16.841
+        },
+        {
+          "text": "learning",
+          "start": 16.927,
+          "end": 17.097
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Getting started: Zoom + math software",
+      "text": "Here's how to get started. First, put on your headphones and join Zoom using the link your teacher gives you. Open your math software, too. Keep both open during tutoring. You'll start in the main Zoom room, where the tutors will welcome you.",
+      "start_s": 27.674,
+      "duration_s": 16.17,
+      "words": [
+        {
+          "text": "Here's",
+          "start": 0.299,
+          "end": 0.555
+        },
+        {
+          "text": "how",
+          "start": 0.597,
+          "end": 0.683
+        },
+        {
+          "text": "to",
+          "start": 0.725,
+          "end": 0.768
+        },
+        {
+          "text": "get",
+          "start": 0.811,
+          "end": 0.896
+        },
+        {
+          "text": "started",
+          "start": 0.939,
+          "end": 1.152
+        },
+        {
+          "text": "First",
+          "start": 2.099,
+          "end": 2.313
+        },
+        {
+          "text": "put",
+          "start": 2.782,
+          "end": 2.91
+        },
+        {
+          "text": "on",
+          "start": 2.953,
+          "end": 2.995
+        },
+        {
+          "text": "your",
+          "start": 3.038,
+          "end": 3.166
+        },
+        {
+          "text": "headphones",
+          "start": 3.209,
+          "end": 3.55
+        },
+        {
+          "text": "and",
+          "start": 3.763,
+          "end": 3.849
+        },
+        {
+          "text": "join",
+          "start": 3.891,
+          "end": 4.105
+        },
+        {
+          "text": "Zoom",
+          "start": 4.275,
+          "end": 4.531
+        },
+        {
+          "text": "using",
+          "start": 4.659,
+          "end": 4.83
+        },
+        {
+          "text": "the",
+          "start": 4.958,
+          "end": 5.043
+        },
+        {
+          "text": "link",
+          "start": 5.086,
+          "end": 5.257
+        },
+        {
+          "text": "your",
+          "start": 5.342,
+          "end": 5.385
+        },
+        {
+          "text": "teacher",
+          "start": 5.427,
+          "end": 5.598
+        },
+        {
+          "text": "gives",
+          "start": 5.726,
+          "end": 5.897
+        },
+        {
+          "text": "you",
+          "start": 5.982,
+          "end": 6.067
+        },
+        {
+          "text": "Open",
+          "start": 6.929,
+          "end": 7.1
+        },
+        {
+          "text": "your",
+          "start": 7.143,
+          "end": 7.271
+        },
+        {
+          "text": "math",
+          "start": 7.313,
+          "end": 7.441
+        },
+        {
+          "text": "software",
+          "start": 7.527,
+          "end": 7.911
+        },
+        {
+          "text": "too",
+          "start": 8.039,
+          "end": 8.167
+        },
+        {
+          "text": "Keep",
+          "start": 9.029,
+          "end": 9.199
+        },
+        {
+          "text": "both",
+          "start": 9.242,
+          "end": 9.413
+        },
+        {
+          "text": "open",
+          "start": 9.498,
+          "end": 9.626
+        },
+        {
+          "text": "during",
+          "start": 9.797,
+          "end": 9.925
+        },
+        {
+          "text": "tutoring",
+          "start": 10.053,
+          "end": 10.351
+        },
+        {
+          "text": "You'll",
+          "start": 11.206,
+          "end": 11.334
+        },
+        {
+          "text": "start",
+          "start": 11.377,
+          "end": 11.59
+        },
+        {
+          "text": "in",
+          "start": 11.675,
+          "end": 11.718
+        },
+        {
+          "text": "the",
+          "start": 11.761,
+          "end": 11.846
+        },
+        {
+          "text": "main",
+          "start": 11.889,
+          "end": 12.059
+        },
+        {
+          "text": "Zoom",
+          "start": 12.23,
+          "end": 12.443
+        },
+        {
+          "text": "room",
+          "start": 12.529,
+          "end": 12.699
+        },
+        {
+          "text": "where",
+          "start": 13.083,
+          "end": 13.211
+        },
+        {
+          "text": "the",
+          "start": 13.254,
+          "end": 13.297
+        },
+        {
+          "text": "tutors",
+          "start": 13.339,
+          "end": 13.595
+        },
+        {
+          "text": "will",
+          "start": 13.723,
+          "end": 13.851
+        },
+        {
+          "text": "welcome",
+          "start": 13.894,
+          "end": 14.065
+        },
+        {
+          "text": "you",
+          "start": 14.193,
+          "end": 14.321
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Your breakout room",
+      "text": "Next, your tutor will move you into your own breakout room\u2014a smaller Zoom room just for you. You might only see yourself at first. That's okay! You're in the right place. Your tutor helps a few students and visits their rooms one at a time. Stay in your room and start your math work. Your tutor will come to you.",
+      "start_s": 43.843,
+      "duration_s": 22.187,
+      "words": [
+        {
+          "text": "Next",
+          "start": 0.299,
+          "end": 0.555
+        },
+        {
+          "text": "your",
+          "start": 0.981,
+          "end": 1.237
+        },
+        {
+          "text": "tutor",
+          "start": 1.28,
+          "end": 1.536
+        },
+        {
+          "text": "will",
+          "start": 1.579,
+          "end": 1.707
+        },
+        {
+          "text": "move",
+          "start": 1.749,
+          "end": 1.92
+        },
+        {
+          "text": "you",
+          "start": 2.005,
+          "end": 2.091
+        },
+        {
+          "text": "into",
+          "start": 2.133,
+          "end": 2.219
+        },
+        {
+          "text": "your",
+          "start": 2.347,
+          "end": 2.432
+        },
+        {
+          "text": "own",
+          "start": 2.475,
+          "end": 2.645
+        },
+        {
+          "text": "breakout",
+          "start": 2.731,
+          "end": 3.072
+        },
+        {
+          "text": "room",
+          "start": 3.157,
+          "end": 3.556
+        },
+        {
+          "text": "a",
+          "start": 3.655,
+          "end": 3.755
+        },
+        {
+          "text": "smaller",
+          "start": 3.797,
+          "end": 4.053
+        },
+        {
+          "text": "Zoom",
+          "start": 4.224,
+          "end": 4.437
+        },
+        {
+          "text": "room",
+          "start": 4.523,
+          "end": 4.651
+        },
+        {
+          "text": "just",
+          "start": 4.821,
+          "end": 4.992
+        },
+        {
+          "text": "for",
+          "start": 5.12,
+          "end": 5.205
+        },
+        {
+          "text": "you",
+          "start": 5.248,
+          "end": 5.376
+        },
+        {
+          "text": "You",
+          "start": 6.409,
+          "end": 6.451
+        },
+        {
+          "text": "might",
+          "start": 6.494,
+          "end": 6.622
+        },
+        {
+          "text": "only",
+          "start": 6.665,
+          "end": 6.75
+        },
+        {
+          "text": "see",
+          "start": 6.878,
+          "end": 7.049
+        },
+        {
+          "text": "yourself",
+          "start": 7.091,
+          "end": 7.177
+        },
+        {
+          "text": "at",
+          "start": 7.433,
+          "end": 7.475
+        },
+        {
+          "text": "first",
+          "start": 7.518,
+          "end": 7.689
+        },
+        {
+          "text": "That's",
+          "start": 8.508,
+          "end": 8.721
+        },
+        {
+          "text": "okay",
+          "start": 8.764,
+          "end": 8.849
+        },
+        {
+          "text": "You're",
+          "start": 9.882,
+          "end": 10.053
+        },
+        {
+          "text": "in",
+          "start": 10.095,
+          "end": 10.138
+        },
+        {
+          "text": "the",
+          "start": 10.181,
+          "end": 10.223
+        },
+        {
+          "text": "right",
+          "start": 10.266,
+          "end": 10.351
+        },
+        {
+          "text": "place",
+          "start": 10.437,
+          "end": 10.65
+        },
+        {
+          "text": "Your",
+          "start": 11.512,
+          "end": 11.64
+        },
+        {
+          "text": "tutor",
+          "start": 11.682,
+          "end": 11.938
+        },
+        {
+          "text": "helps",
+          "start": 12.024,
+          "end": 12.152
+        },
+        {
+          "text": "a",
+          "start": 12.28,
+          "end": 12.322
+        },
+        {
+          "text": "few",
+          "start": 12.365,
+          "end": 12.536
+        },
+        {
+          "text": "students",
+          "start": 12.578,
+          "end": 12.834
+        },
+        {
+          "text": "and",
+          "start": 13.048,
+          "end": 13.261
+        },
+        {
+          "text": "visits",
+          "start": 13.304,
+          "end": 13.56
+        },
+        {
+          "text": "their",
+          "start": 13.645,
+          "end": 13.773
+        },
+        {
+          "text": "rooms",
+          "start": 13.816,
+          "end": 14.114
+        },
+        {
+          "text": "one",
+          "start": 14.242,
+          "end": 14.498
+        },
+        {
+          "text": "at",
+          "start": 14.541,
+          "end": 14.584
+        },
+        {
+          "text": "a",
+          "start": 14.626,
+          "end": 14.669
+        },
+        {
+          "text": "time",
+          "start": 14.712,
+          "end": 14.925
+        },
+        {
+          "text": "Stay",
+          "start": 15.872,
+          "end": 16.128
+        },
+        {
+          "text": "in",
+          "start": 16.171,
+          "end": 16.256
+        },
+        {
+          "text": "your",
+          "start": 16.299,
+          "end": 16.384
+        },
+        {
+          "text": "room",
+          "start": 16.427,
+          "end": 16.598
+        },
+        {
+          "text": "and",
+          "start": 16.768,
+          "end": 16.896
+        },
+        {
+          "text": "start",
+          "start": 16.939,
+          "end": 17.195
+        },
+        {
+          "text": "your",
+          "start": 17.238,
+          "end": 17.323
+        },
+        {
+          "text": "math",
+          "start": 17.366,
+          "end": 17.536
+        },
+        {
+          "text": "work",
+          "start": 17.622,
+          "end": 17.75
+        },
+        {
+          "text": "Your",
+          "start": 19.38,
+          "end": 19.55
+        },
+        {
+          "text": "tutor",
+          "start": 19.593,
+          "end": 19.806
+        },
+        {
+          "text": "will",
+          "start": 19.849,
+          "end": 19.934
+        },
+        {
+          "text": "come",
+          "start": 19.977,
+          "end": 20.148
+        },
+        {
+          "text": "to",
+          "start": 20.233,
+          "end": 20.318
+        },
+        {
+          "text": "you",
+          "start": 20.361,
+          "end": 20.446
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "When your tutor joins",
+      "text": "When your tutor joins, say hello! Make sure you can hear each other. Then share your screen so they can see your math. Show them what you've tried, and tell them where you need help.",
+      "start_s": 66.031,
+      "duration_s": 12.232,
+      "words": [
+        {
+          "text": "When",
+          "start": 0.341,
+          "end": 0.469
+        },
+        {
+          "text": "your",
+          "start": 0.512,
+          "end": 0.597
+        },
+        {
+          "text": "tutor",
+          "start": 0.64,
+          "end": 0.853
+        },
+        {
+          "text": "joins",
+          "start": 0.896,
+          "end": 1.109
+        },
+        {
+          "text": "say",
+          "start": 1.579,
+          "end": 1.749
+        },
+        {
+          "text": "hello",
+          "start": 1.792,
+          "end": 1.92
+        },
+        {
+          "text": "Make",
+          "start": 3.081,
+          "end": 3.251
+        },
+        {
+          "text": "sure",
+          "start": 3.294,
+          "end": 3.422
+        },
+        {
+          "text": "you",
+          "start": 3.465,
+          "end": 3.55
+        },
+        {
+          "text": "can",
+          "start": 3.593,
+          "end": 3.635
+        },
+        {
+          "text": "hear",
+          "start": 3.678,
+          "end": 3.806
+        },
+        {
+          "text": "each",
+          "start": 3.891,
+          "end": 3.934
+        },
+        {
+          "text": "other",
+          "start": 3.977,
+          "end": 4.147
+        },
+        {
+          "text": "Then",
+          "start": 5.095,
+          "end": 5.265
+        },
+        {
+          "text": "share",
+          "start": 5.436,
+          "end": 5.607
+        },
+        {
+          "text": "your",
+          "start": 5.649,
+          "end": 5.777
+        },
+        {
+          "text": "screen",
+          "start": 5.82,
+          "end": 6.076
+        },
+        {
+          "text": "so",
+          "start": 6.204,
+          "end": 6.332
+        },
+        {
+          "text": "they",
+          "start": 6.375,
+          "end": 6.46
+        },
+        {
+          "text": "can",
+          "start": 6.503,
+          "end": 6.588
+        },
+        {
+          "text": "see",
+          "start": 6.631,
+          "end": 6.759
+        },
+        {
+          "text": "your",
+          "start": 6.801,
+          "end": 6.887
+        },
+        {
+          "text": "math",
+          "start": 6.929,
+          "end": 7.1
+        },
+        {
+          "text": "Show",
+          "start": 8.005,
+          "end": 8.261
+        },
+        {
+          "text": "them",
+          "start": 8.303,
+          "end": 8.389
+        },
+        {
+          "text": "what",
+          "start": 8.431,
+          "end": 8.517
+        },
+        {
+          "text": "you've",
+          "start": 8.559,
+          "end": 8.73
+        },
+        {
+          "text": "tried",
+          "start": 8.773,
+          "end": 8.986
+        },
+        {
+          "text": "and",
+          "start": 9.327,
+          "end": 9.498
+        },
+        {
+          "text": "tell",
+          "start": 9.541,
+          "end": 9.754
+        },
+        {
+          "text": "them",
+          "start": 9.797,
+          "end": 9.882
+        },
+        {
+          "text": "where",
+          "start": 9.925,
+          "end": 10.01
+        },
+        {
+          "text": "you",
+          "start": 10.053,
+          "end": 10.181
+        },
+        {
+          "text": "need",
+          "start": 10.223,
+          "end": 10.309
+        },
+        {
+          "text": "help",
+          "start": 10.351,
+          "end": 10.479
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Math goals + fruit snack",
+      "text": "Your tutor will also help you set math goals, like how much time you'll spend practicing or how much work you'll finish. Each week, if you reach at least one of your goals, you can earn a fruit snack from your teacher!",
+      "start_s": 78.263,
+      "duration_s": 12.99,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.341,
+          "end": 0.469
+        },
+        {
+          "text": "tutor",
+          "start": 0.512,
+          "end": 0.768
+        },
+        {
+          "text": "will",
+          "start": 0.853,
+          "end": 0.939
+        },
+        {
+          "text": "also",
+          "start": 0.981,
+          "end": 1.109
+        },
+        {
+          "text": "help",
+          "start": 1.28,
+          "end": 1.451
+        },
+        {
+          "text": "you",
+          "start": 1.493,
+          "end": 1.579
+        },
+        {
+          "text": "set",
+          "start": 1.621,
+          "end": 1.792
+        },
+        {
+          "text": "math",
+          "start": 1.835,
+          "end": 2.048
+        },
+        {
+          "text": "goals",
+          "start": 2.133,
+          "end": 2.304
+        },
+        {
+          "text": "like",
+          "start": 2.688,
+          "end": 2.859
+        },
+        {
+          "text": "how",
+          "start": 2.987,
+          "end": 3.115
+        },
+        {
+          "text": "much",
+          "start": 3.157,
+          "end": 3.2
+        },
+        {
+          "text": "time",
+          "start": 3.328,
+          "end": 3.541
+        },
+        {
+          "text": "you'll",
+          "start": 3.627,
+          "end": 3.755
+        },
+        {
+          "text": "spend",
+          "start": 3.797,
+          "end": 3.925
+        },
+        {
+          "text": "practicing",
+          "start": 4.011,
+          "end": 4.48
+        },
+        {
+          "text": "or",
+          "start": 4.779,
+          "end": 4.907
+        },
+        {
+          "text": "how",
+          "start": 4.992,
+          "end": 5.12
+        },
+        {
+          "text": "much",
+          "start": 5.163,
+          "end": 5.248
+        },
+        {
+          "text": "work",
+          "start": 5.291,
+          "end": 5.461
+        },
+        {
+          "text": "you'll",
+          "start": 5.547,
+          "end": 5.717
+        },
+        {
+          "text": "finish",
+          "start": 5.76,
+          "end": 5.845
+        },
+        {
+          "text": "Each",
+          "start": 7.006,
+          "end": 7.177
+        },
+        {
+          "text": "week",
+          "start": 7.305,
+          "end": 7.475
+        },
+        {
+          "text": "if",
+          "start": 7.817,
+          "end": 7.902
+        },
+        {
+          "text": "you",
+          "start": 7.945,
+          "end": 8.03
+        },
+        {
+          "text": "reach",
+          "start": 8.073,
+          "end": 8.201
+        },
+        {
+          "text": "at",
+          "start": 8.286,
+          "end": 8.329
+        },
+        {
+          "text": "least",
+          "start": 8.371,
+          "end": 8.499
+        },
+        {
+          "text": "one",
+          "start": 8.585,
+          "end": 8.841
+        },
+        {
+          "text": "of",
+          "start": 8.883,
+          "end": 8.926
+        },
+        {
+          "text": "your",
+          "start": 8.969,
+          "end": 9.054
+        },
+        {
+          "text": "goals",
+          "start": 9.097,
+          "end": 9.225
+        },
+        {
+          "text": "you",
+          "start": 9.737,
+          "end": 9.907
+        },
+        {
+          "text": "can",
+          "start": 9.95,
+          "end": 10.035
+        },
+        {
+          "text": "earn",
+          "start": 10.078,
+          "end": 10.163
+        },
+        {
+          "text": "a",
+          "start": 10.206,
+          "end": 10.249
+        },
+        {
+          "text": "fruit",
+          "start": 10.291,
+          "end": 10.505
+        },
+        {
+          "text": "snack",
+          "start": 10.59,
+          "end": 10.761
+        },
+        {
+          "text": "from",
+          "start": 10.846,
+          "end": 10.931
+        },
+        {
+          "text": "your",
+          "start": 10.974,
+          "end": 11.102
+        },
+        {
+          "text": "teacher",
+          "start": 11.102,
+          "end": 11.23
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "When your tutor steps out",
+      "text": "Sometimes, your tutor will step out to help another student. Stay in your room and keep working. They'll check back in with you. Need help before they return? Click \"Raise Hand\" in Zoom. While you wait, try another step or another problem if you can. If you can't hear your tutor or can't share your screen, let your teacher know.",
+      "start_s": 91.253,
+      "duration_s": 22.978,
+      "words": [
+        {
+          "text": "Sometimes",
+          "start": 0.299,
+          "end": 0.683
+        },
+        {
+          "text": "your",
+          "start": 1.109,
+          "end": 1.365
+        },
+        {
+          "text": "tutor",
+          "start": 1.408,
+          "end": 1.621
+        },
+        {
+          "text": "will",
+          "start": 1.664,
+          "end": 1.749
+        },
+        {
+          "text": "step",
+          "start": 1.792,
+          "end": 2.005
+        },
+        {
+          "text": "out",
+          "start": 2.048,
+          "end": 2.176
+        },
+        {
+          "text": "to",
+          "start": 2.261,
+          "end": 2.304
+        },
+        {
+          "text": "help",
+          "start": 2.347,
+          "end": 2.475
+        },
+        {
+          "text": "another",
+          "start": 2.603,
+          "end": 2.688
+        },
+        {
+          "text": "student",
+          "start": 2.816,
+          "end": 3.072
+        },
+        {
+          "text": "Stay",
+          "start": 4.062,
+          "end": 4.275
+        },
+        {
+          "text": "in",
+          "start": 4.318,
+          "end": 4.361
+        },
+        {
+          "text": "your",
+          "start": 4.403,
+          "end": 4.489
+        },
+        {
+          "text": "room",
+          "start": 4.531,
+          "end": 4.702
+        },
+        {
+          "text": "and",
+          "start": 4.915,
+          "end": 5.043
+        },
+        {
+          "text": "keep",
+          "start": 5.086,
+          "end": 5.257
+        },
+        {
+          "text": "working",
+          "start": 5.342,
+          "end": 5.47
+        },
+        {
+          "text": "They'll",
+          "start": 6.289,
+          "end": 6.417
+        },
+        {
+          "text": "check",
+          "start": 6.46,
+          "end": 6.588
+        },
+        {
+          "text": "back",
+          "start": 6.673,
+          "end": 6.801
+        },
+        {
+          "text": "in",
+          "start": 6.844,
+          "end": 6.929
+        },
+        {
+          "text": "with",
+          "start": 6.972,
+          "end": 7.057
+        },
+        {
+          "text": "you",
+          "start": 7.143,
+          "end": 7.228
+        },
+        {
+          "text": "Need",
+          "start": 8.175,
+          "end": 8.303
+        },
+        {
+          "text": "help",
+          "start": 8.346,
+          "end": 8.474
+        },
+        {
+          "text": "before",
+          "start": 8.559,
+          "end": 8.602
+        },
+        {
+          "text": "they",
+          "start": 8.773,
+          "end": 8.858
+        },
+        {
+          "text": "return",
+          "start": 8.901,
+          "end": 8.986
+        },
+        {
+          "text": "Click",
+          "start": 10.104,
+          "end": 10.275
+        },
+        {
+          "text": "Raise",
+          "start": 10.403,
+          "end": 10.616
+        },
+        {
+          "text": "Hand",
+          "start": 10.744,
+          "end": 10.957
+        },
+        {
+          "text": "in",
+          "start": 11.171,
+          "end": 11.213
+        },
+        {
+          "text": "Zoom",
+          "start": 11.256,
+          "end": 11.469
+        },
+        {
+          "text": "While",
+          "start": 12.305,
+          "end": 12.475
+        },
+        {
+          "text": "you",
+          "start": 12.518,
+          "end": 12.646
+        },
+        {
+          "text": "wait",
+          "start": 12.689,
+          "end": 12.774
+        },
+        {
+          "text": "try",
+          "start": 13.115,
+          "end": 13.627
+        },
+        {
+          "text": "another",
+          "start": 13.713,
+          "end": 13.841
+        },
+        {
+          "text": "step",
+          "start": 13.969,
+          "end": 14.267
+        },
+        {
+          "text": "or",
+          "start": 14.438,
+          "end": 14.609
+        },
+        {
+          "text": "another",
+          "start": 14.779,
+          "end": 14.95
+        },
+        {
+          "text": "problem",
+          "start": 15.078,
+          "end": 15.291
+        },
+        {
+          "text": "if",
+          "start": 15.505,
+          "end": 15.59
+        },
+        {
+          "text": "you",
+          "start": 15.633,
+          "end": 15.718
+        },
+        {
+          "text": "can",
+          "start": 15.761,
+          "end": 15.889
+        },
+        {
+          "text": "If",
+          "start": 17.22,
+          "end": 17.348
+        },
+        {
+          "text": "you",
+          "start": 17.391,
+          "end": 17.476
+        },
+        {
+          "text": "can't",
+          "start": 17.519,
+          "end": 17.689
+        },
+        {
+          "text": "hear",
+          "start": 17.775,
+          "end": 17.86
+        },
+        {
+          "text": "your",
+          "start": 17.903,
+          "end": 18.031
+        },
+        {
+          "text": "tutor",
+          "start": 18.073,
+          "end": 18.329
+        },
+        {
+          "text": "or",
+          "start": 18.457,
+          "end": 18.756
+        },
+        {
+          "text": "can't",
+          "start": 18.841,
+          "end": 19.097
+        },
+        {
+          "text": "share",
+          "start": 19.14,
+          "end": 19.311
+        },
+        {
+          "text": "your",
+          "start": 19.353,
+          "end": 19.481
+        },
+        {
+          "text": "screen",
+          "start": 19.524,
+          "end": 19.78
+        },
+        {
+          "text": "let",
+          "start": 20.207,
+          "end": 20.548
+        },
+        {
+          "text": "your",
+          "start": 20.591,
+          "end": 20.676
+        },
+        {
+          "text": "teacher",
+          "start": 20.719,
+          "end": 20.847
+        },
+        {
+          "text": "know",
+          "start": 21.017,
+          "end": 21.188
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Outro",
+      "text": "Keep practicing, ask questions, and take it one step at a time. Your tutor is here to help you reach your goals. You've got this!",
+      "start_s": 114.231,
+      "duration_s": 9.092,
+      "words": [
+        {
+          "text": "Keep",
+          "start": 0.299,
+          "end": 0.512
+        },
+        {
+          "text": "practicing",
+          "start": 0.555,
+          "end": 1.067
+        },
+        {
+          "text": "ask",
+          "start": 1.536,
+          "end": 1.664
+        },
+        {
+          "text": "questions",
+          "start": 1.835,
+          "end": 1.963
+        },
+        {
+          "text": "and",
+          "start": 2.603,
+          "end": 2.901
+        },
+        {
+          "text": "take",
+          "start": 2.944,
+          "end": 3.072
+        },
+        {
+          "text": "it",
+          "start": 3.115,
+          "end": 3.157
+        },
+        {
+          "text": "one",
+          "start": 3.2,
+          "end": 3.413
+        },
+        {
+          "text": "step",
+          "start": 3.499,
+          "end": 3.712
+        },
+        {
+          "text": "at",
+          "start": 3.755,
+          "end": 3.797
+        },
+        {
+          "text": "a",
+          "start": 3.84,
+          "end": 3.883
+        },
+        {
+          "text": "time",
+          "start": 3.925,
+          "end": 4.096
+        },
+        {
+          "text": "Your",
+          "start": 5.043,
+          "end": 5.171
+        },
+        {
+          "text": "tutor",
+          "start": 5.214,
+          "end": 5.47
+        },
+        {
+          "text": "is",
+          "start": 5.598,
+          "end": 5.641
+        },
+        {
+          "text": "here",
+          "start": 5.683,
+          "end": 5.811
+        },
+        {
+          "text": "to",
+          "start": 5.854,
+          "end": 5.939
+        },
+        {
+          "text": "help",
+          "start": 5.982,
+          "end": 6.067
+        },
+        {
+          "text": "you",
+          "start": 6.153,
+          "end": 6.238
+        },
+        {
+          "text": "reach",
+          "start": 6.281,
+          "end": 6.409
+        },
+        {
+          "text": "your",
+          "start": 6.494,
+          "end": 6.537
+        },
+        {
+          "text": "goals",
+          "start": 6.579,
+          "end": 6.75
+        },
+        {
+          "text": "You've",
+          "start": 7.569,
+          "end": 7.74
+        },
+        {
+          "text": "got",
+          "start": 7.783,
+          "end": 7.911
+        },
+        {
+          "text": "this",
+          "start": 7.996,
+          "end": 8.167
+        }
+      ]
+    }
+  ],
+  "paced": {
+    "sentence_gap_s": 0.35,
+    "scene_gap_s": 0.8,
+    "cuts": 35
+  }
+}
